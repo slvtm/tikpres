@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikPress Clone - Index Berita</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="logo">tik<span>Press</span></h1>
+            <div class="mode-toggle" onclick="document.body.classList.toggle('dark-mode')">
+                <i class="fa fa-sun"></i>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <i class="fa fa-search"></i>
+            <input type="text" placeholder="Kata Pencarian...">
+        </div>
+
+        <nav class="side-nav">
+            <a href="#"><i class="fa fa-home"></i> Home</a>
+            <a href="#"><i class="fa fa-rss"></i> Index Berita</a>
+            <a href="#" class="active"><i class="fa fa-bolt"></i> Menu Dropdown <i
+                    class="fa fa-chevron-down f-right"></i></a>
+            <div class="submenu">
+                <a href="#">Submenu 1.1</a>
+                <a href="#">Submenu 1.2</a>
+            </div>
+            <a href="#"><i class="fa fa-tablet-alt"></i> ePaper</a>
+            <a href="#"><i class="fa fa-shopping-cart"></i> Buy TikPress</a>
+        </nav>
+
+        <div class="app-btn">Aplikasi (Desktop)</div>
+
+        <div class="social-follow">
+            <h3 class="social-title"><i class="fa fa-share-nodes"></i> Ikuti Kami</h3>
+            <ul class="social-list">
+                <li><a href="#"><i class="fab fa-facebook-f"></i> facebook.com</a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i> instagram.com</a></li>
+                <li><a href="#"><i class="fab fa-threads"></i> threads.com</a></li>
+                <li><a href="#"><i class="fab fa-youtube"></i> youtube.com</a></li>
+                <li><a href="#"><i class="fab fa-x-twitter"></i> x.com</a></li>
+                <li><a href="#"><i class="fab fa-tiktok"></i> tiktok.com</a></li>
+                <li><a href="#"><i class="fab fa-telegram-plane"></i> telegram.org</a></li>
+                <li><a href="#"><i class="fab fa-pinterest-p"></i> id.pinterest.com</a></li>
+            </ul>
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/10/tikpress-ads-300x250-v2.webp" alt="">
+        </div>
+    </aside>
+    </aside>
+
+    <div class="floating-settings">
+        <i class="fa fa-cog fa-spin"></i>
+    </div>
+
+    <!-- konten -->
+    <main class="main-content">
+        <div class="container">
+            <div class="fixed-ads-left">
+                <img src="https://hariannusantara.com/wp-content/uploads/2019/06/gambar-pemandangan-hd7.jpg"
+                    alt="Ads Left">
+                <div style="font-size: 14px; font-weight: bold; margin-top: 5px;">160x600</div>
+            </div>
+
+            <div class="fixed-ads-right">
+                <img src="https://hariannusantara.com/wp-content/uploads/2019/06/gambar-pemandangan-hd7.jpg"
+                    alt="Ads Right">
+                <div style="font-size: 14px; font-weight: bold; margin-top: 5px;">160x600</div>
+            </div>
+
+            <div class="top-navbar sticky-top">
+                <div class="top-links">
+                    <a href="#"><i class="fa fa-rss"></i> Index Berita</a>
+                    <a href="#"><i class="fa fa-headphones"></i> Technology</a>
+                    <a href="#"><i class="fa fa-plane"></i> Travel</a>
+                    <a href="#"><i class="fa fa-lightbulb"></i> Inspirations</a>
+                    <a href="#"><i class="fa fa-bookmark"></i> Dropdown <i class="fa fa-chevron-down"></i></a>
+                    <a href="#"><i class="fa fa-shopping-cart"></i> Buy TikPress</a>
+                </div>
+            </div>
+
+            <div class="breaking-news">
+                <div class="bn-thumb">
+                    <img src="https://via.placeholder.com/35" alt="icon">
+                </div>
+                <div class="bn-title">
+                    Power Up: Advanced Charging Solutions and Battery Tech Innovations
+                </div>
+                <div class="bn-label">Breaking News</div>
+            </div>
+
+            <div class="trending-tags">
+                <span class="trending-label">Trending Tags</span>
+                <div class="tags-list">
+                    <a href="#">AI Gadgets</a>
+                    <a href="#">Wearable Technology</a>
+                    <a href="#">Smart Homes</a>
+                    <a href="#">Smart Living</a>
+                    <a href="#">Eco-Friendly Tech</a>
+                </div>
+            </div>
+
+            <!-- banner -->
+            <div class="hero-banner">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/10/tikpress-ads-728x200-1.webp"
+                    alt="Banner">
+            </div>
+
+            <!-- bagian slide -->
+            <div class="main-image">
+                <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="http://tikpress.oketheme.com/wp-content/uploads/2025/02/remote-work2-768x504.webp"
+                                class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>The Best Productivity Tools for Remote Work</h5>
+                                <div class="post-meta">
+                                    <span><i class="fa-regular fa-calendar"></i> Minggu, 23 Feb 2025</span>
+                                    <span><i class="fa-regular fa-user"></i> Steve Roger</span>
+                                    <span><i class="fa-regular fa-eye"></i> 2.922</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="http://tikpress.oketheme.com/wp-content/uploads/2025/01/mixed-reality-tikpress.webp"
+                                class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>The Future of Mixed Reality: Blending the Virtual and the real</h5>
+                                <div class="post-meta">
+                                    <span><i class="fa-regular fa-calendar"></i> Selasa, 28 Jan 2025</span>
+                                    <span><i class="fa-regular fa-user"></i> Lili Cheng</span>
+                                    <span><i class="fa-regular fa-eye"></i> 5.392</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/future-of-tech-and-gadgets-featured-1200x675-1-768x432.webp"
+                                class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Innovations Leading Us Towards a Sustainable Future</h5>
+                                <div class="post-meta">
+                                    <span><i class="fa-regular fa-calendar"></i> Rabu, 1 Jan 2025</span>
+                                    <span><i class="fa-regular fa-user"></i> Steve Roger </span>
+                                    <span><i class="fa-regular fa-eye"></i> 5.392</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- pilihan editor -->
+
+            <div class="main-editor">
+                <div class="editor-header">
+                    <div class="editor-title">
+                        <i class="fas fa-ticket-alt"></i> Pilihan Editor
+                    </div>
+                    <div class="editor-nav">
+                        <button class="nav-btn" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+                        <button class="nav-btn" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="slider-wrapper">
+                    <div class="slider-content" id="sliderContent">
+
+                        <div class="slide-group">
+                            <div class="editor-card">
+                                <div class="card-thumb">
+                                    <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/cr7-vide.webp"
+                                        alt="CR7">
+                                    <div class="badge-list"><span class="badge-item">SPORT</span></div>
+                                    <div class="play-overlay"><i class="fas fa-play"></i></div>
+                                </div>
+                                <div class="card-info">
+                                    <h3>Will Cristiano Ronaldo Play Tonight in Al-Nassr vs Al-Ettifaq Saudi Pro...</h3>
+                                    <p class="card-date">Minggu, 23 Feb 2025</p>
+                                    <p class="card-desc">Al Nassr failed to win major title with Cristiano Ronaldo in
+                                        the squad. The Portuguese superstar has been incredible...</p>
+                                </div>
+                            </div>
+
+                            <div class="editor-card">
+                                <div class="card-thumb">
+                                    <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/remote-work2-768x504.webp"
+                                        alt="Work">
+                                    <div class="badge-list">
+                                        <span class="badge-item">LIFESTYLE</span>
+                                        <span class="badge-item">TECHNOLOGY</span>
+                                    </div>
+                                </div>
+                                <div class="card-info">
+                                    <h3>The Best Productivity Tools for Remote Work</h3>
+                                    <p class="card-date">Minggu, 23 Feb 2025</p>
+                                    <p class="card-desc">As the timeline of technology perpetually accelerates, 2023
+                                        emerges as a testament to human creativity and ingenuity...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slide-group">
+                            <div class="editor-card">
+                                <div class="card-thumb">
+                                    <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/mixed-reality.webp"
+                                        alt="VR">
+                                    <div class="badge-list">
+                                        <span class="badge-item">SOFTWARE</span>
+                                        <span class="badge-item">TECHNOLOGY</span>
+                                    </div>
+                                    <div class="play-overlay"><i class="fas fa-play"></i></div>
+                                </div>
+                                <div class="card-info">
+                                    <h3>The Future of Mixed Reality: Blending the Virtual and the Real</h3>
+                                    <p class="card-date">Selasa, 28 Jan 2025</p>
+                                    <p class="card-desc">At Microsoft Ignite 2023, we are announcing Copilot in
+                                        Microsoft Dynamics 365 Guides, which combines AI power...</p>
+                                </div>
+                            </div>
+
+                            <div class="editor-card">
+                                <div class="card-thumb">
+                                    <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/Gadgets-for-Business-Travelers-400x267.webp"
+                                        alt="Gadgets">
+                                    <div class="badge-list">
+                                        <span class="badge-item">GADGETS</span>
+                                        <span class="badge-item">TRAVEL</span>
+                                    </div>
+                                </div>
+                                <div class="card-info">
+                                    <h3>Gadgets on the Go: Top Tech for Business Travelers</h3>
+                                    <p class="card-date">Selasa, 21 Jan 2025</p>
+                                    <p class="card-desc">As the timeline of technology perpetually accelerates, 2023
+                                        emerges as a testament to human creativity and ingenuity...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- topik terhangat -->
+
+            <div class="container">
+    <header class="header-section">
+        <h2 class="title"><i class="fas fa-fire" style="color: #e91e63;"></i> Topik Terhangat</h2>
+        <nav class="categories">
+            <span class="category active">Sport</span>
+            <span class="category">Technology</span>
+            <span class="category">War</span>
+            <span class="category">Gadgets</span>
+            <span class="category">Inspirations</span>
+        </nav>
+    </header>
+
+    <div class="news-list">
+        <article class="news-card">
+            <div class="news-image">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/cr7-vide.webp" alt="Berita 1">
+            </div>
+            <div class="news-content">
+                <h3 class="news-title">Will Cristiano Ronaldo Play Tonight in Al-Nassr vs Al-Ettifaq Saudi Pro League 2024-25 Match?</h3>
+                <div class="news-meta">
+                    <i class="far fa-calendar-alt"></i> Minggu, 23 Feb 2025
+                </div>
+                <p class="news-excerpt">Al Nassr failed to win major title with Cristiano Ronaldo in the squad. The Portuguese superstar has been incredible in front of the goal and...</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <div class="news-image">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/messi-miami.webp" alt="Berita 2">
+                <div class="play-button"><i class="fas fa-play-circle"></i></div>
+                <span class="duration">07.09</span>
+            </div>
+            <div class="news-content">
+                <h3 class="news-title">Messi has two assists as Inter Miami plays NYCFC to draw in MLS season opener: Highlights</h3>
+                <div class="news-meta">
+                    <i class="far fa-calendar-alt"></i> Senin, 20 Jan 2025
+                </div>
+                <p class="news-excerpt">All it took was five minutes for Lionel Messi to make his mark at the start of Inter Miami's 2025 Major League Soccer season. About 95...</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <div class="news-image">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/sport1.2-300x210.webp" alt="Berita 2">
+                <div class="play-button"><i class="fas fa-play-circle"></i></div>
+                <span class="duration">07.09</span>
+            </div>
+            <div class="news-content">
+                <h3 class="news-title">Luka Doncic's 32-point night helps Lakers finally win in Denver</h3>
+                <div class="news-meta">
+                    <i class="far fa-calendar-alt"></i> Rabu, 15 Jan 2025
+                </div>
+                <p class="news-excerpt">DENVER — It took Luka Doncic only one quarter Saturday to match his highest scoring output from his first three games with the Los Angeles Lakers...</p>
+            </div>
+        </article>
+        <div class="view-all">
+            <a href="#">
+                <span class="arrow">»</span> Lihat Semua: <span class="category-name">Sport</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+        <!-- terpopuler -->
+
+        <div class="trending-container">
+    <header class="header-section">
+        <h2 class="title-popular"><i class="fas fa-chevron-up"></i> Terpopuler</h2>
+    </header>
+
+    <div class="popular-list">
+        <article class="popular-card">
+            <div class="thumb-wrapper">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/gadgetss-150x150.webp" alt="MR News">
+                <div class="play-icon"><i class="fas fa-play"></i></div>
+                <span class="duration-tag">2.10</span>
+            </div>
+            <div class="popular-info">
+                <span class="category-link">Software, Technology</span>
+                <h3 class="popular-title">The Future of Mixed Reality: Blending the Virtual and the Real</h3>
+                <div class="popular-meta">
+                    <span><i class="far fa-calendar"></i> Selasa, 28 Jan 2025</span>
+                    <span><i class="far fa-user"></i> Lili Cheng</span>
+                    <span><i class="far fa-eye"></i> 5.420</span>
+                </div>
+            </div>
+            <div class="rank-number">1</div>
+        </article>
+
+        <article class="popular-card">
+            <div class="thumb-wrapper">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/gadgetss-150x150.webp" alt="Tech News">
+            </div>
+            <div class="popular-info">
+                <span class="category-link">Gadgets, Technology</span>
+                <h3 class="popular-title">Unlikely Origins: The Humble Beginnings of Today’s Tech Titans</h3>
+                <div class="popular-meta">
+                    <span><i class="far fa-calendar"></i> Minggu, 25 Feb 2024</span>
+                    <span><i class="far fa-user"></i> Steve Roger</span>
+                    <span><i class="far fa-eye"></i> 5.379</span>
+                </div>
+            </div>
+            <div class="rank-number">2</div>
+        </article>
+        <article class="popular-card">
+            <div class="thumb-wrapper">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/future-of-tech-and-gadgets-featured-1200x675-1-150x150.webp" alt="Tech News">
+            </div>
+            <div class="popular-info">
+                <span class="category-link">Technology</span>
+                <h3 class="popular-title">Innovations Leading Us Towards a Sustainable Future</h3>
+                <div class="popular-meta">
+                    <span><i class="fa fa-calendar"></i> Rabu, 1 Jan 2025</span>
+                    <span><i class="fa fa-user"></i> Steve Roger</span>
+                    <span><i class="fa fa-eye"></i> 2.991</span>
+                </div>
+            </div>
+            <div class="rank-number">3</div>
+        </article>
+        <article class="popular-card">
+            <div class="thumb-wrapper">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/remote-work2-150x150.webp" alt="Tech News">
+            </div>
+            <div class="popular-info">
+                <span class="category-link">Lifestyle Technology</span>
+                <h3 class="popular-title">The Best Productivity Tools for Remote Work</h3>
+                <div class="popular-meta">
+                    <span><i class="fa fa-calendar"></i> Minggu, 23 Feb 2025</span>
+                    <span><i class="fa fa-user"></i> Steve Roger</span>
+                    <span><i class="fa fa-eye"></i> 2.924</span>
+                </div>
+            </div>
+            <div class="rank-number">4</div>
+        </article>
+        <article class="popular-card">
+            <div class="thumb-wrapper">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/remote-work-150x150.webp" alt="Tech News">
+            </div>
+            <div class="popular-info">
+                <span class="category-link">Reviews</span>
+                <h3 class="popular-title">Remote Ready: Essential Tech Tools for the Digital Nomad</h3>
+                <div class="popular-meta">
+                    <span><i class="fa fa-calendar"></i> Minggu, 23 Feb 2025</span>
+                    <span><i class="fa fa-user"></i> Lili Cheng</span>
+                    <span><i class="fa fa-eye"></i> 2.219</span>
+                </div>
+            </div>
+            <div class="rank-number">5</div>
+        </article>
+    </div>
+</div>
+
+        <!-- parallax -->
+
+        <!-- artikel terbaru -->
+
+        <section class="latest-articles">
+    <div class="section-header">
+        <h2 class="section-title">
+            <span class="icon-check"><i class="fas fa-check-double"></i></span> 
+            Artikel Terbaru
+        </h2>
+        <a href="#" class="view-all">» Lihat Semua</a>
+    </div>
+
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category war">War</span>
+            <h3 class="news-title">Israeli hostage freed by Hamas says 'time is running out' for captives as she describes...</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Minggu, 23 Feb 2025
+            </div>
+            <p class="news-excerpt">
+                TEL AVIV — Yocheved Lifshitz, one of the first Israeli hostages released by Hamas, took the world by surprise in late October when she shook the hand of one of her...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/Israeli-hostage-freed-by-Hamas-300x211.webp" alt="News Image">
+        </div>
+    </article>
+
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category reviews">Reviews</span>
+            <h3 class="news-title">Remote Ready: Essential Tech Tools for the Digital Nomad</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Minggu, 23 Feb 2025
+            </div>
+            <p class="news-excerpt">
+                As the timeline of technology perpetually accelerates, 2023 emerges as a testament to human creativity and ingenuity. The realm of gadgets is no longer restricted to...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/remote-work-300x191.webp" alt="News Image">
+        </div>
+    </article>
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category reviews">Lifestyle Technology</span>
+            <h3 class="news-title">The Best Productivity Tools for Remote Work</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Minggu, 23 Feb 2025
+            </div>
+            <p class="news-excerpt">
+                As the timeline of technology perpetually accelerates, 2023 emerges as a testament to human creativity and ingenuity. The realm of gadgets is no longer restricted to...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/remote-work2-768x504.webp" alt="News Image">
+        </div>
+    </article>
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category reviews">Lifestyle Technology</span>
+            <h3 class="news-title">Will Cristiano Ronaldo Play Tonight in
+            Al-Nassr vs Al-Ettifaq Saudi Pro League 2024-25 Match?</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Minggu, 23 Feb 2025
+            </div>
+            <p class="news-excerpt">
+                Al Nassr failed to win major title with Cristiano Ronaldo in the squad. The Portuguese superstar has been incredible in front of the goal and led the league in goals scored in both his full seasons. Currently the side at the third...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/cr7-vide.webp" alt="News Image">
+        </div>
+    </article>
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category reviews">Sport</span>
+            <h3 class="news-title">Ini 4 Alasan Kenapa Labuan Bajo Menarik untuk Dikunjungi!</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Jumat, 21 Feb 2025
+            </div>
+            <p class="news-excerpt">
+                Labuan Bajo telah menjadi salah satu destinasi yang paling banyak diincar oleh wisatawan lokal hingga asing. Memiliki pemandangan yang indah dan kekayaan alam yang menakjubkan, menjadikan Labuan Bajo destinasi liburan...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/labuan-bajo.webp" alt="News Image">
+        </div>
+    </article>
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category reviews">Software Technology</span>
+            <h3 class="news-title">The Future of Mixed Reality: Blending the Virtual and the Real</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Selasa, 28 Jan 2025
+            </div>
+            <p class="news-excerpt">
+                At Microsoft Ignite 2023, we are announcing Copilot in Microsoft Dynamics 365 Guides, which combines the power of generative AI with mixed reality to help frontline...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/mixed-reality.webp" alt="News Image">
+        </div>
+    </article>
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category reviews">Gadgets Travel</span>
+            <h3 class="news-title">Gadgets on the Go: Top Tech for Business Travelers</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Selasa, 21 Jan 2025
+            </div>
+            <p class="news-excerpt">
+                As the timeline of technology perpetually accelerates, 2023 emerges as a testament to human creativity and ingenuity. The realm of gadgets is no longer restricted to...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/Gadgets-for-Business-Travelers-400x267.webp" alt="News Image">
+        </div>
+    </article>
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category reviews">Sport</span>
+            <h3 class="news-title">Messi has two assists as Inter Miami plays NYCFC to draw in MLS season opener: Highlights</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Senin, 20 Jan 2025
+            </div>
+            <p class="news-excerpt">
+                All it took was five minutes for Lionel Messi to make his mark at the start of Inter Miami’s 2025 Major League Soccer season. About 95 minutes later, Messi shined...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/messi-miami.webp" alt="News Image">
+        </div>
+    </article>
+    <article class="news-item">
+        <div class="news-content">
+            <span class="category reviews">Sport</span>
+            <h3 class="news-title">Luka Doncic’s 32-point night helps Lakers finally win in Denver</h3>
+            <div class="news-meta">
+                <i class="far fa-calendar-alt"></i> Rabu, 15 Jan 2025
+            </div>
+            <p class="news-excerpt">
+                DENVER — It took Luka Doncic only one quarter Saturday to match his highest scoring output from his first three games with the Los Angeles Lakers, tallying 16 points whil...
+            </p>
+        </div>
+        <div class="news-image">
+            <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/sport1.2-300x210.webp" alt="News Image">
+        </div>
+    </article>
+</section>
+ 
+
+        <!-- artikel rekomendasi -->
+         <div class="news-container">
+    <h2 class="section-title">
+        <span class="icon">👍</span> Artikel Rekomendasi
+    </h2>
+
+    <div class="news-list">
+        <div class="news-item">
+            <div class="news-image">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/gadgetss-150x150.webp" alt="News Image">
+            </div>
+            <div class="news-content">
+                <div class="news-meta">
+                    <span class="date">📅 Minggu, 25 Feb 2024</span>
+                </div>
+                <h3 class="news-title">Unlikely Origins: The Humble Beginnings of Today's Tech Titans</h3>
+                <div class="news-category">Gadgets, Technology</div>
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="news-image">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/Commercial-Cleaning-Robot-150x150.webp" alt="News Image">
+            </div>
+            <div class="news-content">
+                <div class="news-meta">
+                    <span class="date">📅 Rabu, 21 Feb 2024</span>
+                </div>
+                <h3 class="news-title">Inspirational Tales of Gadgets Changing Lives for the Better</h3>
+                <div class="news-category">Inspirations</div>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="news-image">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/Israeli-hostage-freed-by-Hamas-150x150.webp" alt="News Image">
+            </div>
+            <div class="news-content">
+                <div class="news-meta">
+                    <span class="date">📅 Minggu, 23 Feb 2025</span>
+                </div>
+                <h3 class="news-title">Israeli hostage freed by Hamas says ‘time is running out’ for captives as she describes harrowing conditions</h3>
+                <div class="news-category">War</div>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="news-image">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/01/messi-tikpress-150x150.webp" alt="News Image">
+            </div>
+            <div class="news-content">
+                <div class="news-meta">
+                    <span class="date">📅 Senin, 20 Jan 2025</span>
+                </div>
+                <h3 class="news-title">Messi has two assists as Inter Miami plays NYCFC to draw in MLS season opener: Highlights</h3>
+                <div class="news-category">Sport</div>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="news-image">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/cristiano-tikpress-150x150.webp" alt="News Image">
+            </div>
+            <div class="news-content">
+                <div class="news-meta">
+                    <span class="date">📅 Minggu, 23 Feb 2025</span>
+                </div>
+                <h3 class="news-title">Will Cristiano Ronaldo Play Tonight in Al-Nassr vs Al-Ettifaq Saudi Pro League 2024-25 Match?</h3>
+                <div class="news-category">Sport</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- video terbaru -->
+
+        <div class="video-section">
+    <div class="section-header">
+        <h2 class="section-title">
+            <span class="play-icon">▶</span> Video Terbaru
+        </h2>
+        <div class="nav-buttons">
+            <button class="nav-btn">&lt;</button>
+            <button class="nav-btn">&gt;</button>
+        </div>
+    </div>
+
+    <div class="video-grid">
+        <div class="video-card">
+            <div class="thumbnail-container">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/cr7-vide.webp" alt="Video Thumbnail">
+                <div class="play-overlay"><span>▶</span></div>
+                <div class="video-duration">12.39</div>
+            </div>
+            <div class="video-info">
+                <p class="video-date">📅 Minggu, 23 Feb 2025</p>
+                <h3 class="news-title">Will Cristiano Ronaldo Play Tonight in Al-Nassr vs Al-Ettifaq Saudi Pro...</h3>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="thumbnail-container">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/remote-work2-768x504.webp" alt="Video Thumbnail">
+                <div class="play-overlay"><span>▶</span></div>
+                <div class="video-duration">26.54</div>
+            </div>
+            <div class="video-info">
+                <p class="video-date">📅 Jumat, 21 Feb 2025</p>
+                <h3 class="news-title">Ini 4 Alasan Kenapa Labuan Bajo Menarik untuk Dikunjungi!</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- foto terbaru -->
+         <div class="photo-section">
+    <div class="section-header">
+        <h2 class="section-title">
+            <span class="photo-icon">🖼️</span> Foto Terbaru
+        </h2>
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="document.querySelector('.photo-grid').scrollBy({left: -250, behavior: 'smooth'})">&lt;</button>
+            <button class="nav-btn" onclick="document.querySelector('.photo-grid').scrollBy({left: 250, behavior: 'smooth'})">&gt;</button>
+        </div>
+    </div>
+
+    <div class="photo-grid">
+        <div class="photo-card">
+            <div class="image-container">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/remote-work2-768x504.webp" alt="Productivity Tools">
+                <div class="photo-count">📷 5</div>
+            </div>
+            <div class="photo-info">
+                <p class="photo-date">📅 Minggu, 23 Feb 2025</p>
+                <h3 class="news-title">The Best Productivity Tools for Remote Work</h3>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <div class="image-container">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2025/02/sport1.2-300x210.webp" alt="Luka Doncic">
+                <div class="photo-count">📷 5</div>
+            </div>
+            <div class="photo-info">
+                <p class="photo-date">📅 Rabu, 15 Jan 2025</p>
+                <h3 class="news-title">Luka Doncic's 32-point night helps Lakers...</h3>
+            </div>
+        </div>
+
+        <div class="photo-card">
+            <div class="image-container">
+                <img src="https://tikpress.oketheme.com/wp-content/uploads/2024/02/future-of-tech-and-gadgets-featured-1200x675-1-768x432.webp" alt="Innovations">
+                <div class="photo-count">📷 4</div>
+            </div>
+            <div class="photo-info">
+                <p class="photo-date">📅 Rabu, 1 Jan 2025</p>
+                <h3 class="news-title">Innovations Leading Us Towards a...</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- informasi -->
+            <div class="card mt-4 card-informasi-custom">
+                <div class="card-body p-0">
+                    <p class="informasi-text">
+                        <span class="label-informasi">Informasi:</span>
+                        Website ini adalah live demo tema WordPress TikPress. TikPress adalah tema WordPress modern
+                        untuk majalah online dan portal berita. Desainnya terinspirasi dari aplikasi populer TikTok
+                        dengan sidebar kiri fixed dan konten yang ramping, sehingga nyaman dibaca di berbagai perangkat.
+                        Free update & full support!
+                    </p>
+                </div>
+            </div>
+
+            <div class="ad-banner">
+                <div class="bg-image"></div>
+
+                <div class="text-overlay">
+                    <h1>Advertisement 728x90</h1>
+                </div>
+            </div>
+
+            
+            <!-- footer -->
+            <footer class="footer-compact">
+                <div class="widget-row-small">
+                    <div class="widget-small">
+                        <h4 class="widget-title-small">Widget Kiri</h4>
+                        <p class="text-small">Tersedia widget area footer, dapat dengan mudah untuk Anda tambahkan
+                            melalui menu Widgets. Flexibel!</p>
+                    </div>
+                    <div class="widget-small">
+                        <h4 class="widget-title-small">Widget Kanan</h4>
+                        <p class="text-small">Tersedia widget area footer, dapat dengan mudah untuk Anda tambahkan
+                            melalui menu Widgets. Flexibel!</p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom-compact">
+                    <div class="footer-links-small">
+                        <a href="#"><i class="fas fa-user-shield"></i> Privacy</a>
+                        <a href="#"><i class="fas fa-copyright"></i> Disclaimer</a>
+                        <a href="#"><i class="fas fa-users"></i> About</a>
+                        <a href="#"><i class="fas fa-phone"></i> Contact</a>
+                    </div>
+                    <p class="brand-small">TikPress – Majalah Online Masa Kini</p>
+                </div>
+            </footer>
+            </div>
+        </div>
+
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
+        <script src="script.js"></script>
+
+
+    </main>
+</body>
+
+</html>

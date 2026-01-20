@@ -1,0 +1,1350 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --tp-pink: #ff0050;
+    --tp-dark-bg: #1a1a1a;
+    --tp-body-bg: #ffffff;
+    --tp-text: #333333;
+    --tp-border: #eeeeee;
+}
+
+body.dark-mode {
+    --tp-body-bg: #000000;
+    --tp-text: #ffffff;
+    --tp-border: #333333;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    background-color: var(--tp-body-bg);
+    color: var(--tp-text);
+    transition: 0.3s;
+}
+        .main-content {
+            margin-left: 345px; /* Jarak tetap untuk sidebar */
+            flex: 1; 
+            padding: 20px;
+            display: flex;
+            justify-content: center; /* Menengahkan .container secara presisi */
+            min-height: 100vh;
+            background-color: var(--tp-body-bg);
+        }
+        /* 4. Container Konten - Diperkecil ke 700px agar Iklan Kiri Muat */
+        .container-wrapper {
+            width: 700px; 
+            position: relative; /* Patokan posisi iklan */
+            background: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* 5. Iklan Melayang Presisi */
+        .ads-sticky {
+            position: absolute; /* Menempel pada container-wrapper */
+            top: 60px;
+            width: 140px; /* Iklan dipersempit sedikit dari 160 ke 140 */
+            height: 100%; /* Iklan boleh melayang sepanjang artikel ini */
+
+        }
+
+        /* Posisi Iklan Kiri (Menjorok keluar ke kiri konten) */
+        .ads-left {
+            left: -180px; 
+        }
+
+        /* Posisi Iklan Kanan (Menjorok keluar ke kanan konten) */
+        .ads-right {
+            right: -180px; 
+        }
+
+        /* Gambar Iklan - Menggunakan Sticky agar ikut scroll */
+        .ads-sticky img {
+            width: 150px;
+            height: 500px;
+            object-fit: cover;
+            position: sticky;
+            top: 20px;
+            border-radius: 4px;
+        }
+
+        .ads-label {
+            font-size: 9px;
+            text-align: center;
+            color: #aaa;
+            margin-top: 5px;
+        }
+
+        /* 6. Responsivitas Khusus */
+        @media (max-width: 1300px) {
+            /* Jika masih terasa sempit di 14 inci, iklan kiri disembunyikan agar tidak nabrak sidebar */
+            .ads-left { display: none; }
+        }
+
+/* Sidebar Left */
+.sidebar {
+    width: 360px;
+    height: 100vh;
+    background: var(--tp-body-bg);
+    border-right: 1px solid var(--tp-border);
+    position: fixed;
+    padding: 20px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--tp-pink);
+}
+
+.mode-toggle {
+    cursor: pointer;
+    padding: 5px;
+    border: 1px solid var(--tp-border);
+    border-radius: 4px;
+}
+
+.search-box {
+    background: #f5f5f5;
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    font-size: 14px;
+    width: 100%;
+}
+
+.side-nav a {
+    display: block;
+    padding: 12px 0;
+    color: var(--tp-text);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid var(--tp-border);
+}
+
+.side-nav a.active {
+    color: var(--tp-pink);
+}
+
+.side-nav i {
+    width: 25px;
+}
+
+.f-right {
+    float: right;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.submenu {
+    padding-left: 20px;
+    font-size: 14px;
+}
+
+.app-btn {
+    background: var(--tp-pink);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 4px;
+    margin-top: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Sosial Media (Ikuti Kami) */
+.social-follow {
+    margin-top: 30px;
+    padding-bottom: 50px;
+}
+
+.social-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-title i {
+    color: var(--tp-pink);
+}
+
+.social-list {
+    list-style: none;
+    padding: 0;
+}
+
+.social-list li {
+    margin-bottom: 15px;
+}
+
+.social-list a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--tp-text);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.social-list a i {
+    width: 35px;
+    height: 35px;
+    background: #333;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+/* Iklan Fixed (Kiri & Kanan) */
+.fixed-ads-left,
+.fixed-ads-right {
+    position: fixed;
+    top: 15px;
+    width: 160px;
+    text-align: left;
+    z-index: 10;
+}
+
+.fixed-ads-left {
+    left: 350px;
+}
+
+.fixed-ads-right {
+    right: -60px;
+}
+
+.fixed-ads-left img,
+.fixed-ads-right img {
+    width: 110px;
+    height: 670px;
+    object-fit: cover;
+    opacity: 0.9;
+    display: block;
+    border: 1px solid var(--tp-border);
+    border-radius: 4px;
+}
+
+@media (max-width: 1300px) {
+    .fixed-ads-left,
+    .fixed-ads-right {
+        display: none !important; /* Iklan dihapus dari tampilan */
+    }
+}
+
+.ads-label {
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #888;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* Main Content Area */
+
+/* Pastikan container memiliki max-width yang konsisten */
+.container {
+    width: 100%;
+    max-width: 800px; /* Anda bisa kecilkan ke 750px jika ingin lebih ramping */
+    margin: 0 auto; 
+    position: relative;
+    z-index: 5;
+}   
+.top-navbar {
+    background: #1a1a1a;
+    border-top: 4px solid var(--tp-pink);
+    padding: 10px 15px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 18px;
+}
+
+.breaking-news {
+    display: flex;
+    align-items: center;
+    background: var(--tp-body-bg);
+    border: 1px solid var(--tp-border);
+    margin-top: 15px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.bn-thumb img {
+    display: block;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+.bn-title {
+    flex: 1;
+    padding: 0 15px;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.bn-label {
+    background: var(--tp-pink);
+    color: white;
+    padding: 12px 15px;
+    font-weight: bold;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.trending-tags {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.trending-label {
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: 2px solid var(--tp-pink);
+}
+
+.tags-list a {
+    text-decoration: none;
+    color: #666;
+    border: 1px solid var(--tp-border);
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+.hero-banner,
+.main-image {
+    margin-top: 15px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-banner img,
+.main-image img {
+    width: 100%;
+    display: block;
+}
+
+/* carousel */
+
+/* --- Style untuk Main Image (Carousel) --- */
+.main-image {
+    margin-top: 20px;
+    background: var(--tp-body-bg); /* Mengikuti tema */
+    border: 1px solid var(--tp-border); /* Sama dengan border trending tags */
+    border-radius: 4px; /* Sama dengan radius top-navbar & tags */
+    overflow: hidden; /* Memastikan gambar tidak keluar dari radius */
+}
+
+/* Mengatur tinggi gambar agar seragam */
+.carousel-item img {
+    height: 450px;
+    object-fit: cover; /* Gambar tidak penyet meski di-resize */
+}
+
+/* Custom Caption agar teks terbaca jelas */
+.carousel-caption {
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    padding: 40px 20px 20px;
+    text-align: left; /* Rata kiri agar rapi */
+}
+
+.carousel-caption h5 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+/* Style Meta Data (Tanggal, User, Eye) */
+.post-meta {
+    font-size: 13px;
+    display: flex;
+    gap: 15px;
+    color: #ddd;
+}
+
+.post-meta i {
+    color: var(--tp-pink); /* Menggunakan warna pink brand */
+    margin-right: 5px;
+}
+
+/* Indikator Bulat Carousel */
+.carousel-indicators [button] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+
+/* pilihan editor */
+
+:root {
+    --primary-cyan: #00bcd4;
+    --text-dark: #333;
+    --text-muted: #777;
+    --bg-card: #ffffff;
+    --border-soft: #f0f0f0;
+}
+
+.main-editor {
+    max-width: 800px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+}
+
+/* Header */
+.editor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.editor-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.editor-title i {
+    color: #ff4081; /* Warna pink icon */
+}
+
+/* Navigasi Bulat */
+.nav-btn {
+    background: #ebebeb;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: #555;
+    transition: 0.3s;
+    margin-left: 5px;
+}
+
+.nav-btn:hover {
+    background: #ddd;
+}
+
+/* Slider logic */
+.slider-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.slider-content {
+    display: flex;
+    transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.slide-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Membagi 2 kolom */
+    gap: 20px;
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Kartu */
+.editor-card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid var(--border-soft);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.editor-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Gambar & Badge */
+.card-thumb {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+}
+
+.card-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge-list {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    display: flex;
+    gap: 5px;
+    z-index: 2;
+}
+
+.badge-item {
+    background: var(--primary-cyan);
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.play-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.85);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    font-size: 14px;
+}
+
+/* topik terhangat */
+
+/* Header & Kategori */
+.header-section {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid var(--border-header); /* Menggunakan variabel */
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    transition: border-color 0.3s ease; /* Transisi halus saat ganti tema */
+}
+
+/* Tambahkan ini agar judul "Topik Terhangat" juga berubah warnanya */
+.header-section .title {
+    color: var(--text-main);
+    transition: color 0.3s ease;
+}
+
+.title {
+    font-size: 24px;
+    margin-right: 20px;
+    color: #333;
+}
+
+.categories {
+    display: flex;
+    gap: 15px;
+}
+
+.category {
+    font-size: 14px;
+    color: #e91e63;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.category.active {
+    background-color: #00bcd4;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+/* News Card Layout */
+.news-card {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.news-image {
+    position: relative;
+    flex: 0 0 280px; /* Lebar tetap untuk gambar */
+}
+
+.news-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Overlay Video (Opsional) */
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 40px;
+    opacity: 0.8;
+}
+
+.duration {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 2px 6px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+/* News Text Content */
+.news-content {
+    flex: 1;
+}
+
+.news-title {
+    font-size: 18px;
+    color: var(--text-title); /* Mengambil nilai dari variabel */
+    line-height: 1.3;
+    margin-bottom: 10px;
+    font-weight: bold;
+    transition: color 0.3s ease; /* Animasi halus saat ganti warna */
+}
+
+.news-meta {
+    font-size: 13px;
+    color: var(--text-meta); /* Menggunakan variabel */
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.news-excerpt {
+    font-size: 14px;
+    color: var(--text-excerpt); /* Menggunakan variabel */
+    line-height: 1.5;
+    transition: color 0.3s ease;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 600px) {
+    .news-card {
+        flex-direction: column;
+    }
+    .news-image {
+        flex: 1;
+    }
+}
+
+/* terpopuler */
+:root {
+    --bg-card: #ffffff;
+    --text-main: #222222;
+    --text-muted: #888888;
+    --accent-color: #e91e63; /* Warna pink untuk nomor & ikon */
+    --category-color: #00bcd4; /* Warna cyan untuk kategori */
+    --border-line: #f0f0f0;
+}
+
+.dark-theme {
+    --bg-card: #1a1a1a;
+    --text-main: #ffffff;
+    --text-muted: #aaaaaa;
+    --border-line: #333333;
+}
+
+.trending-container {
+    max-width: 800px;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header Terpopuler */
+.title-popular {
+    color: var(--text-title);
+    font-size: 20px;
+    border-bottom: 2px solid var(--border-line);
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.title-popular i {
+    color: var(--accent-color);
+    font-size: 16px;
+}
+
+/* Card Style */
+.popular-card {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-line);
+    gap: 20px;
+    position: relative;
+}
+
+.thumb-wrapper {
+    position: relative;
+    flex: 0 0 160px;
+}
+
+.thumb-wrapper img {
+    width: 100%;
+    border-radius: 4px;
+    display: block;
+}
+
+/* Kategori & Judul */
+.category-link {
+    color: var(--category-color);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.popular-title {
+    font-size: 16px;
+    color: var(--text-title);
+    margin: 5px 0;
+    line-height: 1.4;
+    padding-right: 40px; /* Ruang untuk nomor */
+}
+
+/* Meta Data (Tanggal, User, View) */
+.popular-meta {
+    font-size: 12px;
+    color: var(--text-muted);
+    display: flex;
+    gap: 15px;
+}
+
+/* Nomor Urut (Ranking) */
+.rank-number {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 48px;
+    font-weight: bold;
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--accent-color); /* Efek outline nomor */
+    opacity: 0.8;
+}
+
+/* Badge Durasi/Play (Optional) */
+.duration-tag {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* parallax */
+
+/* artikel terbaru */
+.latest-articles {
+    max-width: 850px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Header Bagian */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--text-color); /* Menggunakan variabel */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: color 0.3s ease; /* Opsional: agar transisi warna halus */
+}
+
+.icon-check {
+    color: #ff0055; /* Warna pink ikon centang */
+    font-size: 18px;
+}
+
+.view-all {
+    text-decoration: none;
+    color: var(--link-secondary);
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/* Pengaturan Card Berita */
+.news-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #f5f5f5;
+    align-items: flex-start;
+}
+
+/* Bagian Teks (Kiri) */
+.news-content {
+    flex: 1; /* Mengambil sisa ruang */
+}
+
+.category {
+    font-size: 12px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.category.war { color: #00bcd4; } /* Warna Cyan */
+.category.reviews { color: #00bcd4; }
+
+.news-title {
+    font-size: 18px;
+    color: var(--news-color); /* Mengacu pada variabel di atas */
+    line-height: 1.3;
+    margin: 0 0 10px 0;
+    font-weight: 600;
+    transition: color 0.3s ease; /* Menghaluskan perubahan warna */
+}
+.news-meta {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 12px;
+}
+
+.news-excerpt {
+    font-size: 14px;
+    color: var(--news-excerpt); /* Dinamis mengikuti tema */
+    line-height: 1.6;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+/* Bagian Gambar (Kanan) */
+.news-image {
+    flex: 0 0 280px; /* Lebar tetap untuk gambar */
+}
+
+.news-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 600px) {
+    .news-item {
+        flex-direction: column-reverse; /* Gambar jadi di atas pada layar kecil */
+    }
+    .news-image {
+        flex: 1;
+        width: 100%;
+    }
+}
+
+/* artikel rekomendasi */
+/* video terbaru */
+
+:root {
+    --bg-card: #ffffff;
+    --text-main: #333333;
+    --text-muted: #888888;
+    --accent-red: #ff0050;
+    --border-btn: #ff0050;
+}
+
+/* Skema Dark Mode */
+[data-theme='dark'] {
+    --bg-card: #1e1e1e;
+    --text-main: #ffffff;
+    --text-muted: #aaaaaa;
+    --border-btn: #ff4d88;
+}
+
+.video-section {
+    max-width: 900px;
+    margin: 20px auto;
+    font-family: sans-serif;
+}
+
+/* Header Setup */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--text-section); /* Akan mengambil #333 atau #fff tergantung tema */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease; /* Opsional: agar perubahan warna mulus */
+}
+
+.play-icon {
+    color: var(--accent-red);
+    border: 2px solid var(--accent-red);
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+/* Tombol Navigasi Kanan */
+.nav-btn {
+    border: 1px solid var(--accent-red);
+    background: transparent;
+    color: var(--accent-red);
+    padding: 2px 8px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+/* Grid Layout */
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Membagi dua kolom */
+    gap: 20px;
+}
+
+.video-card {
+    background: var(--bg-card);
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Thumbnail & Overlay */
+.thumbnail-container {
+    position: relative;
+    aspect-ratio: 16 / 9;
+}
+
+.thumbnail-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.play-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.3);
+    border: 2px solid white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.video-duration {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 2px 6px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+/* Info Text */
+.video-info {
+    padding: 15px;
+}
+
+.video-date {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.news-title {
+    font-size: 16px;
+    color: var(--text-main);
+    line-height: 1.4;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* foto tebaru */
+
+:root {
+    --bg-card: #ffffff;
+    --text-main: #333333;
+    --text-muted: #777777;
+    --accent-pink: #e91e63;
+}
+
+[data-theme='dark'] {
+    --bg-card: #1e1e1e;
+    --text-main: #ffffff;
+    --text-muted: #aaaaaa;
+}
+
+.photo-section {
+    max-width: 1000px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Judul dengan variabel warna yang kamu minta sebelumnya */
+.section-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.photo-icon {
+    color: var(--accent-pink);
+    font-size: 22px;
+}
+
+/* Navigasi Button */
+.nav-btn {
+    border: 1px solid var(--accent-pink);
+    background: transparent;
+    color: var(--accent-pink);
+    padding: 2px 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Grid & Slider Logic */
+.photo-grid {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc(33.333% - 14px); /* Tampilkan 3 kartu sekaligus */
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding-bottom: 15px;
+}
+
+.photo-grid::-webkit-scrollbar { display: none; }
+
+.photo-card {
+    background: var(--bg-card);
+    border-radius: 4px;
+    scroll-snap-align: start;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Image & Indicator */
+.image-container {
+    position: relative;
+    aspect-ratio: 1 / 1; /* Foto biasanya persegi di galeri ini */
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-count {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.photo-info {
+    padding: 15px;
+}
+
+.photo-date {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.news-title {
+    font-size: 16px;
+    color: var(--text-main);
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+}
+
+
+/* footer */
+ .footer-compact {
+    max-width: 800px;
+    margin: 20px auto 0;
+    background: #111;
+    padding: 20px;
+    border-top: 2px solid #ff0050;
+}
+
+.widget-row-small {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.widget-small { flex: 1; }
+.widget-title-small { color: #ff0050; font-size: 16px; margin-bottom: 10px; }
+.text-small { color: #888; font-size: 12px; line-height: 1.5; }
+
+.footer-bottom-compact {
+    text-align: center;
+    border-top: 1px solid #222;
+    padding-top: 15px;
+}
+
+.footer-links-small {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.footer-links-small a { color: #fff; text-decoration: none; font-size: 11px; }
+.brand-small { font-size: 12px; font-weight: bold; color: #fff; margin: 0; }
+
+
+/* Animasi */
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(20px) scale(0.9); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes scaleUp {
+    from { opacity: 0; transform: scale(0.5); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@media (max-width: 1150px) { 
+    .fixed-ads-left {
+        display: none;
+    }
+    .container {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 900px) {
+    .sidebar {
+        display: none;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+/* 9. Container untuk seluruh list */
+.news-index {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Jarak antar card */
+    margin-top: 20px;
+}
+
+/* --- KOTAK INFORMASI CUSTOM --- */
+
+.card-informasi-custom {
+    background-color: var(--tp-bg-informasi) !important; 
+    color: var(--tp-text) !important;
+    
+    /* Garis tepi dasar menggunakan Cyan transparan agar halus */
+    border: 1px solid rgba(0, 188, 212, 0.3) !important; 
+    border-radius: 8px !important;
+    
+    padding: 20px;
+    margin-top: 30px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* EFEK HOVER (Menyamakan warna garis tepi dengan label) */
+.card-informasi-custom:hover {
+    transform: translateY(-5px) !important;
+    
+    /* Bayangan menggunakan sedikit rona biru agar senada */
+    box-shadow: 0 10px 25px rgba(0, 188, 212, 0.2) !important; 
+    
+    /* Warna garis tepi menjadi Cyan Solid sesuai label-informasi */
+    border-color: #00bcd4 !important; 
+}
+
+/* Mode Gelap Penyesuaian Shadow */
+body.dark-mode .card-informasi-custom:hover {
+    box-shadow: 0 10px 25px rgba(0, 188, 212, 0.4) !important;
+}
+
+.label-informasi {
+    color: #00bcd4; /* Biru Cyan */
+    font-weight: 800;
+    text-transform: uppercase;
+    border-bottom: 2px dashed #00bcd4; 
+    margin-right: 8px;
+    display: inline-block;
+}
+
+.informasi-text {
+    line-height: 1.6;
+    font-size: 14px;
+    display: inline; /* Agar teks menyambung di samping label */
+}
+
+/* Container utama banner */
+.ad-banner {
+    width: 775px;
+    height: 90px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center; /* Posisi teks vertikal di tengah */
+}
+
+/* Mengatur gambar latar belakang */
+.bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Ganti URL di bawah dengan gambar majalah/kolase Anda */
+    background-image: url('https://via.placeholder.com/728x90/e0e0e0/cccccc?text=Magazine+Collage'); 
+    background-size: cover;
+    background-position: center;
+    filter: opacity(0.3) grayscale(0.5); /* Membuat efek pudar seperti contoh */
+    z-index: 1;
+}
+
+/* Kotak putih transparan untuk teks */
+.text-overlay {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.85); /* Putih transparan */
+    padding: 10px 40px 10px 20px;
+    box-shadow: 2px 0 15px rgba(0,0,0,0.05);
+}
+
+/* Gaya teks utama */
+.text-overlay h1 {
+    margin: 0;
+    font-size: 36px;
+    color: #333333;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+
+
+@media (max-width: 900px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 1300px) {
+
+    .fixed-ads-left,
+    .fixed-ads-right,
+    .ads-sticky {
+        display: none !important;
+    }
+
+    .mobile-ads-placeholder {
+        display: block;
+        width: 100%;
+        margin: 20px 0;
+        text-align: center;
+    }
+}
